@@ -11,11 +11,11 @@ export const HONORES = {
           detail: 'Activista',
           place: 'Trinidad y Tobago',
         },
-        {
-          name: 'Jesús Naranjo',
-          detail: 'Liderazgo visionario en Salud',
-          place: 'Venezuela',
-        },
+        // {
+        //   name: 'Jesús Naranjo',
+        //   detail: 'Liderazgo visionario en Salud',
+        //   place: 'Venezuela',
+        // },
       ],
     },
     {
@@ -49,16 +49,16 @@ export const HONORES = {
           detail: 'Reconocimiento institucional',
           place: 'España',
         },
-        {
-          name: 'ONG DDHHUNIVERSAL',
-          detail: 'Reconocimiento institucional',
-          place: 'Estados Unidos',
-        },
-        {
-          name: 'ONG Por amor a los niños',
-          detail: 'Reconocimiento institucional',
-          place: 'Argentina',
-        },
+        // {
+        //   name: 'ONG DDHHUNIVERSAL',
+        //   detail: 'Reconocimiento institucional',
+        //   place: 'Estados Unidos',
+        // },
+        // {
+        //   name: 'ONG Por amor a los niños',
+        //   detail: 'Reconocimiento institucional',
+        //   place: 'Argentina',
+        // },
       ],
     },
     {
@@ -72,12 +72,12 @@ export const HONORES = {
           detail: 'Referente internacional en medicina paliativa',
           place: 'Argentina',
         },
-        {
-          name: 'Dra. Yaquelina Gricel Torres',
-          detail:
-            'Referente en Cirugía Reconstructiva, misiones humanitarias y medicina social',
-          place: 'Argentina',
-        },
+        // {
+        //   name: 'Dra. Yaquelina Gricel Torres',
+        //   detail:
+        //     'Referente en Cirugía Reconstructiva, misiones humanitarias y medicina social',
+        //   place: 'Argentina',
+        // },
         {
           name: 'Dra. Jhorbelys Rojas Dugarte',
           detail:
@@ -131,21 +131,21 @@ export const HONORES = {
             'Presidenta del Comité de la ONU (CEDAW) y vicepresidenta de la Fundación CERMI Mujeres',
           place: 'España',
         },
-        {
-          name: 'Comisionado Oriel Ortega Benítez',
-          detail: 'Ex director general de SENAFRONT',
-          place: 'Panamá',
-        },
-        {
-          name: 'Jessica Lezzi',
-          detail: 'Defensora de DD.HH.',
-          place: 'Argentina',
-        },
-        {
-          name: 'Argenis Angulo',
-          detail: 'Lcdo. Comunicación Social, experto en Deberes Humanos',
-          place: 'Venezuela',
-        },
+        // {
+        //   name: 'Comisionado Oriel Ortega Benítez',
+        //   detail: 'Ex director general de SENAFRONT',
+        //   place: 'Panamá',
+        // },
+        // {
+        //   name: 'Jessica Lezzi',
+        //   detail: 'Defensora de DD.HH.',
+        //   place: 'Argentina',
+        // },
+        // {
+        //   name: 'Argenis Angulo',
+        //   detail: 'Lcdo. Comunicación Social, experto en Deberes Humanos',
+        //   place: 'Venezuela',
+        // },
         {
           name: 'Pilar Bernabé',
           detail:
